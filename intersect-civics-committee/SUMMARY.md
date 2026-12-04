@@ -11,6 +11,7 @@
 ## Meeting Minutes
 
 * [2026 Civics Meeting Minutes](meeting-minutes/2026-civics-meeting-minutes/README.md)
+  * [Civics Minutes 03 Dec '26](meeting-minutes/2026-civics-meeting-minutes/civics-minutes-03-dec-26.md)
   * [Civics Minutes 26 Nov '26](meeting-minutes/2026-civics-meeting-minutes/civics-minutes-26-nov-26.md)
   * [Civics Minutes 19 Nov '26](meeting-minutes/2026-civics-meeting-minutes/civics-minutes-19-nov-26.md)
   * [Civics Minutes 05 Nov'26](meeting-minutes/2026-civics-meeting-minutes/civics-minutes-05-nov26.md)
